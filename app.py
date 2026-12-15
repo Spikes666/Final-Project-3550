@@ -67,5 +67,6 @@ st.markdown(
     - **Regression** — predict a numeric column and compare models
     - **Classification** — predict a categorical column and compare models
     - **Clustering** — group similar rows when there's no target column
+    - **Discover Data** — paste a Reddit link or quote and get free, importable datasets related to it
     """
 )
