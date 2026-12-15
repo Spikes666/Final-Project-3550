@@ -12,7 +12,11 @@ mobile-friendly Streamlit UI.
 - **Regression** — pick a numeric target and compare Linear, LASSO, Ridge, and Random Forest models on R², MAE, and RMSE.
 - **Classification** — pick a categorical target and compare Logistic Regression, Decision Tree, and Random Forest models on accuracy and a confusion matrix.
 - **Clustering** — group rows with k-means when there's no target column, with an elbow curve and a PCA scatter plot.
+- **Discover Data** — paste a Reddit link or a quote from a thread (e.g. "saw a thread about Hurricane Dolly") and get free, directly-importable datasets related to it, or just paste any direct download link to import it straight in.
 - **Mobile-friendly** — Streamlit's responsive layout collapses the sidebar into a menu on small screens.
+
+DataLens never reads your browser history — there's no way for a server-side app to do
+that. Discover Data only ever acts on text or links you paste in yourself.
 
 ## Running locally
 
